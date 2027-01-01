@@ -60,3 +60,15 @@ form{padding:4px 0}
 .hero div{padding-right:0}
 }
 .coupon{display:flex;gap:12px;align-items:center}.coupon input{min-width:0;margin:0}.bill .coupon button{padding:10px 16px;background:#913817;color:white;border-radius:6px}.bill label{margin-bottom:6px}.bill .row strong{white-space:nowrap}
+
+.producer{max-width:720px;padding:26px 0 80px;overflow-wrap:anywhere}
+.producer a:not(.cta,.quoteLink),.producer button:not(.cta){color:#893818;text-decoration:underline;text-underline-offset:3px}
+.producer .quoteSheet{margin:24px 0 32px}
+.producer .quoteSheet h2{font-size:clamp(27px,5vw,42px)}
+.producer .quoteSheet .row strong:last-child{white-space:nowrap}
+.producer .mailBox{border-bottom:1px solid #d6cabb}
+.producer .mailBox textarea{font-size:14px;font-family:monospace}
+.producer .privateControls p{white-space:pre-wrap}
+.producer .quoteLink{padding:20px 0}
+.copyChoice input{margin:0 6px 0 0;width:18px;height:18px;vertical-align:middle}
+@media print{.privateControls,.mailBox{display:none!important}.producer{width:100%;padding:0}.producer .quoteSheet .row{padding:7px 0}}
