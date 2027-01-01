@@ -86,3 +86,9 @@ form{padding:4px 0}
 .accountBar button{text-decoration:underline}
 @media(max-width:720px){.studioLogin{grid-template-columns:1fr;margin:12px auto 44px;max-width:460px}.studioImage{height:124px}}
 @media print{.accountBar{display:none}}
+.producerCredit{display:flex;align-items:center;gap:15px;font:24px/1.2 Lora,serif;letter-spacing:-.025em}
+.producerCredit em{display:block;font:bold 12px/1.4 DM,sans-serif;letter-spacing:.16em;margin-top:4px}
+.portrait{width:80px;aspect-ratio:1;flex:none;border-radius:50%;background:url(./andrew.webp) 8% 29% / 128% auto no-repeat;box-shadow:0 0 0 3px #faf7f0,0 0 0 4px #d6cabb}
+.siteBar .brand{white-space:nowrap}
+@media(max-width:760px){.producerCredit{font-size:20px;gap:12px;margin:4px 0 15px}.producerCredit em{font-size:10px;margin-top:2px}.portrait{width:56px}.hero>img{height:clamp(90px,min(52vw,100svh - 530px),32svh)}}
+@media(max-width:370px){.siteBar .brand{font-size:15px}.siteBar .estimate{font-size:11px;padding:8px 5px}}
