@@ -9,8 +9,8 @@
  "background_color": "#faf7f0",
  "theme_color": "#faf7f0",
  "icons": [
-  {"src":"./wa47-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
-  {"src":"./wa47-512.png","type":"image/png","sizes":"512x512","purpose":"any"},
-  {"src":"./wa47-mask.png","type":"image/png","sizes":"512x512","purpose":"maskable"}
+  {"src":"./wa47-192.png?v=293","type":"image/png","sizes":"192x192","purpose":"any"},
+  {"src":"./wa47-512.png?v=293","type":"image/png","sizes":"512x512","purpose":"any"},
+  {"src":"./wa47-mask.png?v=293","type":"image/png","sizes":"512x512","purpose":"maskable"}
  ]
 }
