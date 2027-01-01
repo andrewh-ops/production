@@ -72,3 +72,17 @@ form{padding:4px 0}
 .producer .quoteLink{padding:20px 0}
 .copyChoice input{margin:0 6px 0 0;width:18px;height:18px;vertical-align:middle}
 @media print{.privateControls,.mailBox{display:none!important}.producer{width:100%;padding:0}.producer .quoteSheet .row{padding:7px 0}}
+.studioLogin{display:grid;grid-template-columns:1fr 1fr;max-width:920px;margin:6vh auto;background:#fffdf8;border:1px solid #dfd6c8;border-radius:6px;overflow:hidden}
+.studioImage{background:url(./room.jpg) 46% center/cover}
+.studioLogin section{padding:clamp(24px,4vw,56px)}
+.studioLogin h1{font-size:clamp(32px,3.2vw,42px);margin:12px 0 28px}
+.studioLogin form,.studioLogin label{display:grid;gap:18px}
+.studioLogin label{gap:6px;font-size:15px}
+.studioLogin input{width:100%;font:16px DM;padding:12px;border:1px solid #b6a899;background:#fff;border-radius:4px;color:inherit}
+.studioLogin .cta{width:100%;margin:6px 0 0;justify-content:center}
+.studioLogin form a{text-align:center;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.studioLogin [role=alert]{color:#933416;margin:0}
+.accountBar{display:flex;align-items:center;gap:20px;justify-content:flex-end;font-size:14px}
+.accountBar button{text-decoration:underline}
+@media(max-width:720px){.studioLogin{grid-template-columns:1fr;margin:12px auto 44px;max-width:460px}.studioImage{height:124px}}
+@media print{.accountBar{display:none}}
