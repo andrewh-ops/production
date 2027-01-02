@@ -16,7 +16,7 @@
 <style>#root[hidden],#studio[hidden]{display:none!important}#root .siteBar nav{max-height:calc(100dvh - 88px);overflow-y:auto;overscroll-behavior:contain}#root .stepBack{display:inline-block;margin:0 0 14px;color:#893818;font-size:15px;text-decoration:underline;text-underline-offset:4px}@media print{#root .stepBack{display:none}}#root .inquiryNext,#root .inquirySend{margin-top:22px;padding:16px 0 10px;border-top:1px solid #d6cabb}
 #root .inquiryNext{text-align:center}
 #root .inquirySend h3{margin:0 0 12px}
-</style><style id="studioStyle">
+#studio #share{padding:9px;background:none;color:inherit;border:0}#studio .logo{font-family:Lora,Georgia,serif}#studio .songs{display:flex;flex-wrap:wrap;gap:0 32px}#studio .songs a{padding:14px 0;font-weight:600;text-decoration:none;border-bottom:1px solid #af8069}#studio .songs a:hover{text-decoration:underline}@media(max-width:620px){#studio .songs{display:grid}#studio .songs a span{float:right}}</style><style id="studioStyle">
 @font-face{font-family:DM;src:url(./DMSans_400Regular.ttf);font-display:swap}
 @font-face{font-family:DM;src:url(./DMSans_700Bold.ttf);font-weight:bold;font-display:swap}
 @font-face{font-family:Lora;src:url(./Lora_400Regular.ttf);font-display:swap}
@@ -63,10 +63,10 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 <nav aria-label="Pages"><a href="#home">Home</a><a href="#song">Your song</a><a href="#pricing">Pricing &amp; estimate</a><a href="#contact">Location &amp; availability</a><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login" target="_blank" rel="noopener">Producer login</a>
 <button type="button" id="refresh">Refresh page</button>
 </nav></details><a class="logo" href="#home">Ocoee St Studio</a>
-<button id="share" aria-haspopup="dialog" aria-label="Share Ocoee St Studio"><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M5 10H2v10h16V10h-3"/></svg>Share</button></header>
+<button id="share" aria-haspopup="dialog" aria-label="Share Ocoee St Studio"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 2h7v7H2zM15 2h7v7h-7zM2 15h7v7H2zM14 14h3v3h-3zM21 13v5M13 21h3m3 0h3"/></svg></button></header>
 <dialog id="shareDialog" aria-label="Share Ocoee St Studio"><div><strong>Share Ocoee St Studio</strong><button aria-label="Close sharing" id="closeQR">×</button></div><img alt="QR code for Ocoee St Studio" src="./studio-qr.png"><a href="./">andrewh-ops.github.io/production/</a><div style="margin-top:20px"><button id="shareLink">Share link</button><button id="copyLink">Copy link</button></div><div id="fallback" hidden role="status"></div></dialog>
 <main>
-<section class="hero"><div><div class="tag">Independent recording studio</div>
+<section class="hero"><div><div class="tag">Independent recording studio · Chattanooga, TN</div>
 <h1>Ocoee St<br><em>Studio</em></h1>
 <p>Bring a voice memo, a finished arrangement, or just a song you’ve been playing at home. We’ll listen together and find an arrangement that fits your voice.</p>
 <p class="rate"><strong>Full song production starts at $600.</strong> That includes five hours in the studio, plus editing, mixing and mastering. Additional studio time is $75 an hour.</p>
@@ -75,18 +75,20 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 <section class="split" id="andrew"><div class="bio"><img src="./andrew.webp" alt="Andrew Harris"><div><div class="tag">Your producer</div><h2>Andrew Harris</h2></div></div>
 <div><p>I’m Andrew, a producer, musician and music director. I record in my home studio in Chattanooga, TN, and handle the editing, mixing and mastering.</p>
 <p>My goal as a producer is to serve the song and its purpose. I want to understand what you’re trying to say and what you love about the song when you sing or play it on your own. From the first arrangement decisions to the final master, I want to make sure that never gets lost.</p></div></section>
-<section id="sessions"><div class="tag">Inside a session</div><h2>Recording your song</h2>
-<div class="cols"><article><h3>Before we record</h3><p>Share a <a href="#song">demo and reference songs</a> if you have them. They help me understand your vision and make the session run more smoothly.</p><p>We’ll discuss the arrangement, key and tempo. I’ll prepare the studio and plan our time together.</p></article>
-<article><h3>In the studio</h3><p>We’ll start with a soundcheck and get your headphone mix right. I’ll keep us on schedule so we have time to record every part, listen back together and do as many takes as we need within your booked time.</p></article>
-<article><h3>After the session</h3><p>I’ll edit the takes and apply detailed manual pitch correction (if desired), then mix and master the recording. You’ll have two rounds of revisions to dial in the details before I send your WAV and MP3 files.</p></article></div>
+<section id="listen"><div class="tag">Listen on YouTube</div><h2>Altars &amp; Embers</h2><p>Mixed and mastered by Andrew Harris</p><div class="songs"><a href="https://www.youtube.com/watch?v=ZKGQITTK4OU" target="_blank" rel="noopener">Gratitude <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=PRspKEgq7E8" target="_blank" rel="noopener">Run to the Father <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=B4GFgcI7Zec" target="_blank" rel="noopener">What a Beautiful Name <span aria-hidden="true">↗</span></a></div></section>
+<section id="sessions"><h2>The recording process</h2>
+<div class="cols"><article><h3>Before we record</h3><p>You can <a href="#song">share a rough demo and reference songs</a> to help me hear what you have in mind. We’ll talk through the arrangement, key, tempo and who’s playing each part. I’ll plan our time and set up the mics in advance.</p></article>
+<article><h3>In the studio</h3><p>We’ll start with a soundcheck and get your headphone mix dialed in. We’ll listen back together and do as many takes as we need within our booked time, leaving room for each part.</p></article>
+<article><h3>After the session</h3><p>I’ll edit the takes, apply detailed manual pitch correction (if desired), then mix and master your song. You’ll have two rounds of revisions before I send your finished WAV and MP3 files.</p></article></div>
+<p><strong>Turnaround</strong> depends on the complexity of the recording and any parts we add after the session. We’ll talk through timing as we plan your project.</p>
 <div class="actions"><a href="#pricing">Explore pricing and options →</a></div></section>
-<section class="split" id="contact"><div><h2>Start your project</h2>
+<section class="split" id="contact"><div><h2>Ready to record?</h2>
 <p>Tell me a little about your song, explore your recording options and build an estimate.</p>
-<div class="actions"><a class="cta" href="#song">Plan your recording</a></div></div>
+<div class="actions"><a class="cta" href="#song">Tell me about your song</a></div></div>
 <address><div class="tag">Contact & availability</div><p><strong>Ocoee St Studio</strong><br>2517 Ocoee St.<br>Chattanooga, TN 37406<br><a href="mailto:ajlh.photography@gmail.com">ajlh.photography@gmail.com</a></p><p>Recording sessions are available on weekends or by special appointment. There’s no extra charge for weekends.</p></address></section>
 </main><footer><span>Ocoee St Studio · Andrew Harris</span></footer></div><div hidden id="root"></div>
 <script>
-const url='https://andrewh-ops.github.io/production/?v=141#home';
+const url='https://andrewh-ops.github.io/production/?v=150#home';
 const menu=document.querySelector('#pageMenu'),dialog=document.querySelector('#shareDialog');
 function dismiss(e){if(!menu.contains(e.target))menu.open=false}
 document.addEventListener('pointerdown',dismiss);
@@ -129,7 +131,7 @@ function route(){
  if(plan&&!started){
   started=true;
   const app=document.createElement('script');
-  app.src='./main.js?v=3.1.1';
+  app.src='./main.js?v=3.2.0';
   app.onerror=()=>{root.innerHTML='<p>Unable to load the planner. <a href="./">Return to studio</a></p>'};
   document.body.appendChild(app);
  }
