@@ -54,7 +54,7 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 @media(max-width:370px){#studio .logo img{display:none}}
 </style></head>
 <body><div id="studio"><header><details id="pageMenu"><summary aria-label="Page menu"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></summary>
-<nav aria-label="Pages"><a href="#home">Home</a><a href="#plan">Recording planner</a><a href="#song">Your song</a><a href="#pricing">Pricing &amp; estimate</a><a href="#andrew">Meet Andrew</a><a href="#sessions">Sessions</a><a href="#contact">Contact</a><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login" target="_blank" rel="noopener">Producer login</a>
+<nav aria-label="Pages"><a href="#home">Home</a><a href="#plan">Recording planner</a><a href="#song">Your song</a><a href="#pricing">Pricing &amp; estimate</a><a href="#sessions">Sessions</a><a href="#contact">Contact</a><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login" target="_blank" rel="noopener">Producer login</a>
 <button type="button" id="openQR" aria-haspopup="dialog">Share studio</button><button type="button" id="refresh">Refresh page</button>
 </nav></details><a class="logo" href="#home"><img alt="" width="40" height="40" src="./wa47-180.png">Ocoee St Studio</a>
 <button id="share"><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M5 10H2v10h16V10h-3"/></svg>Share</button></header>
@@ -78,7 +78,7 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 <address><strong>Ocoee St Studio</strong><br>Private home studio<br>Contact me for the address and directions.<br><div class="actions"><a class="cta" href="#song">Contact Andrew</a></div></address></section>
 </main><footer><span>Ocoee St Studio · Andrew Harris</span><button id="copy">Copy studio link</button><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login">Producer login</a></footer></div><div hidden id="root"></div>
 <script>
-const url='https://andrewh-ops.github.io/production/?v=121#home';
+const url='https://andrewh-ops.github.io/production/?v=122#home';
 const menu=document.querySelector('#pageMenu'),dialog=document.querySelector('#shareDialog');
 function dismiss(e){if(!menu.contains(e.target))menu.open=false}
 document.addEventListener('pointerdown',dismiss);
@@ -120,7 +120,7 @@ function route(){
  if(plan&&!started){
   started=true;
   const app=document.createElement('script');
-  app.src='./main.js?v=3.0.1';
+  app.src='./main.js?v=3.0.2';
   app.onerror=()=>{root.innerHTML='<p>Unable to load the planner. <a href="./">Return to studio</a></p>'};
   document.body.appendChild(app);
  }
