@@ -3,7 +3,7 @@
   "short_name": "Ocoee St Studio",
   "description": "Plan your recording session with Andrew Harris.",
   "id": "./",
-  "start_url": "./?v=121#home",
+  "start_url": "./?v=130#home",
   "scope": "./",
   "display": "standalone",
   "background_color": "#faf7f0",
