@@ -11,9 +11,9 @@
 <meta property="og:image:alt" content="Inside Ocoee St Studio">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./wa47-48.png"><link rel="apple-touch-icon" href="./wa47-180.png">
-<link rel="manifest" href="./studio.webmanifest?v=112"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#faf7f0">
+<link rel="manifest" href="./studio.webmanifest?v=120"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#faf7f0">
 <link id="plannerStyle" rel="stylesheet" media="not all" href="./style.css?v=2.9.1">
-<style>#root[hidden],#studio[hidden]{display:none!important}</style><style id="studioStyle">
+<style>#root[hidden],#studio[hidden]{display:none!important}#root .siteBar nav{max-height:calc(100dvh - 88px);overflow-y:auto;overscroll-behavior:contain}#root .stepBack{display:inline-block;margin:0 0 14px;color:#893818;font-size:15px;text-decoration:underline;text-underline-offset:4px}@media print{#root .stepBack{display:none}}</style><style id="studioStyle">
 @font-face{font-family:DM;src:url(./DMSans_400Regular.ttf);font-display:swap}
 @font-face{font-family:DM;src:url(./DMSans_700Bold.ttf);font-weight:bold;font-display:swap}
 @font-face{font-family:Lora;src:url(./Lora_400Regular.ttf);font-display:swap}
@@ -32,10 +32,33 @@ p{margin:0 0 16px;max-width:55ch}.actions{margin-top:26px;flex-wrap:wrap}.cta{ba
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:36px}.cols article{border-top:2px solid #99441f;padding-top:20px}
 address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback{padding:16px;background:#f0e5d6;overflow-wrap:anywhere}
 @media(max-width:800px){.hero,.split,.cols{grid-template-columns:1fr;gap:24px}.hero img{height:auto;aspect-ratio:16/9}.hero h1{font-size:clamp(50px,10vw,70px)}header{flex-wrap:wrap}nav{display:contents}nav a{display:none}nav a:first-child{display:block;order:3;width:100%;border-top:1px solid #d8c9b8;padding-top:12px;color:#903916}nav a:first-child:after{content:' →'}header,footer,.actions{gap:14px}.logo{font-size:16px}.actions{font-size:14px}.cta{padding:14px 17px}.cols p{margin:0}.bio{gap:16px}footer{flex-wrap:wrap}}
+
+#studio header{position:sticky;top:0;background:#faf7f0;z-index:5;gap:8px;justify-content:flex-start;padding:12px 0;flex-wrap:nowrap}
+#studio section{scroll-margin-top:76px}
+#studio .logo{gap:6px;font-size:clamp(15px,4.3vw,19px);white-space:nowrap}
+#studio .logo img{width:32px;height:32px}
+#studio details{position:relative;margin-left:-8px}
+#studio summary{cursor:pointer;display:grid;place-items:center;width:44px;height:44px;list-style:none}
+#studio summary::-webkit-details-marker{display:none}
+#studio nav{display:block;position:absolute;top:100%;left:0;width:min(250px,90vw);padding:7px;background:#fffcf5;border:1px solid #d6cabb;border-radius:8px;box-shadow:0 12px 30px #2b211c20;max-height:calc(100svh - 80px);overflow:auto;overscroll-behavior:contain}
+#studio nav a,#studio nav button{border:0;display:block;width:100%;text-align:left;font:16px/1.45 DM,Arial,sans-serif;padding:12px;border-radius:5px}
+#studio nav a:first-child:after{content:none}
+#studio nav a:hover,#studio nav button:hover,#studio nav a[aria-current]{background:#efe8da;color:#913817}
+#studio #share{margin-left:auto;padding:10px 13px}
+#studio dialog{width:min(380px,94vw);background:#faf7f0;color:inherit;border:0;border-radius:14px;padding:22px;text-align:center}
+#studio dialog::backdrop{background:#20160ece}
+#studio dialog img{width:min(100%,250px,48svh);display:block;margin:16px auto}
+#studio dialog div{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#studio dialog a{font-size:14px;overflow-wrap:anywhere}
+#studio dialog button{padding:10px 12px}
+@media(max-width:370px){#studio .logo img{display:none}}
 </style></head>
-<body><div id="studio"><header><a class="logo" href="#home"><img alt="" width="40" height="40" src="./wa47-180.png">Ocoee St Studio</a>
-<nav><a href="#plan">Recording planner</a><a href="#andrew">Meet Andrew</a><a href="#sessions">Sessions</a><a href="#contact">Contact</a>
-<button id="share"><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M5 10H2v10h16V10h-3"/></svg>Share</button></nav></header>
+<body><div id="studio"><header><details id="pageMenu"><summary aria-label="Page menu"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></summary>
+<nav aria-label="Pages"><a href="#home">Home</a><a href="#plan">Recording planner</a><a href="#song">Your song</a><a href="#pricing">Pricing &amp; estimate</a><a href="#andrew">Meet Andrew</a><a href="#sessions">Sessions</a><a href="#contact">Contact</a><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login" target="_blank" rel="noopener">Producer login</a>
+<button type="button" id="openQR" aria-haspopup="dialog">Share studio</button><button type="button" id="refresh">Refresh page</button>
+</nav></details><a class="logo" href="#home"><img alt="" width="40" height="40" src="./wa47-180.png">Ocoee St Studio</a>
+<button id="share"><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M5 10H2v10h16V10h-3"/></svg>Share</button></header>
+<dialog id="shareDialog" aria-label="Share Ocoee St Studio"><div><strong>Share Ocoee St Studio</strong><button aria-label="Close sharing" id="closeQR">×</button></div><img alt="QR code for Ocoee St Studio" src="./studio-qr.png"><a href="./">andrewh-ops.github.io/production/</a><div style="margin-top:20px"><button id="shareLink">Share link</button><button id="copyLink">Copy link</button></div></dialog>
 <main><div id="fallback" hidden role="status"></div>
 <section class="hero"><div><div class="tag">Independent recording studio</div>
 <h1>Ocoee St<br><em>Studio</em></h1>
@@ -56,6 +79,20 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 </main><footer><span>Ocoee St Studio · Andrew Harris</span><button id="copy">Copy studio link</button><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login">Producer login</a></footer></div><div hidden id="root"></div>
 <script>
 const url='https://andrewh-ops.github.io/production/?v=112';
+const menu=document.querySelector('#pageMenu'),dialog=document.querySelector('#shareDialog');
+function dismiss(e){if(!menu.contains(e.target))menu.open=false}
+document.addEventListener('pointerdown',dismiss);
+document.addEventListener('focusin',dismiss);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
+menu.querySelector('nav').onclick=()=>{menu.open=false};
+document.querySelector('#openQR').onclick=()=>dialog.showModal();
+document.querySelector('#closeQR').onclick=()=>dialog.close();
+document.querySelector('#shareLink').onclick=()=>document.querySelector('#share').click();
+document.querySelector('#copyLink').onclick=e=>copy(e.currentTarget);
+document.querySelector('#refresh').onclick=()=>{
+ const refresh=document.querySelector('#root .siteBar nav button:last-child');
+ if(refresh)refresh.click();else location.reload()
+};
 const info=document.querySelector('#fallback');
 async function copy(button){try{await navigator.clipboard.writeText(url);const old=button.innerHTML;button.disabled=true;button.textContent='Link copied';setTimeout(()=>{button.innerHTML=old;button.disabled=false},2000)}catch{info.hidden=false;info.textContent='Copy this link to share the studio — '+url;info.scrollIntoView()}}
 document.querySelector('#copy').onclick=e=>copy(e.currentTarget);
@@ -69,6 +106,12 @@ document.addEventListener('click',e=>{
  if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){e.preventDefault();location.hash=a.hash}
 });
 function route(){
+ menu.open=false;
+ if(dialog.open)dialog.close();
+ for(const a of menu.querySelectorAll('a')){
+  if(a.hash===(location.hash||'#home'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
+ }
+ 
  const plan=['#song','#pricing','#plan'].includes(location.hash);
  studio.hidden=plan;root.hidden=!plan;
  document.getElementById('studioStyle').media=plan?'not all':'all';
@@ -76,7 +119,7 @@ function route(){
  if(plan&&!started){
   started=true;
   const app=document.createElement('script');
-  app.src='./main.js?v=2.9.8';
+  app.src='./main.js?v=3.0.0';
   app.onerror=()=>{root.innerHTML='<p>Unable to load the planner. <a href="./">Return to studio</a></p>'};
   document.body.appendChild(app);
  }
