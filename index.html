@@ -60,7 +60,7 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 #studio #fallback{display:block;margin-top:12px;font-size:14px}
 </style></head>
 <body><div id="studio"><header><details id="pageMenu"><summary aria-label="Page menu"><svg width="25" height="25" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></summary>
-<nav aria-label="Pages"><a href="#home">Home</a><a href="#song">Your song</a><a href="#pricing">Pricing &amp; estimate</a><a href="#contact">Contact</a><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login" target="_blank" rel="noopener">Producer login</a>
+<nav aria-label="Pages"><a href="#home">Home</a><a href="#song">Your song</a><a href="#pricing">Pricing &amp; estimate</a><a href="#contact">Location &amp; availability</a><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login" target="_blank" rel="noopener">Producer login</a>
 <button type="button" id="refresh">Refresh page</button>
 </nav></details><a class="logo" href="#home">Ocoee St Studio</a>
 <button id="share" aria-haspopup="dialog" aria-label="Share Ocoee St Studio"><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M5 10H2v10h16V10h-3"/></svg>Share</button></header>
@@ -70,22 +70,23 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 <h1>Ocoee St<br><em>Studio</em></h1>
 <p>Bring a voice memo, a finished arrangement, or just a song you’ve been playing at home. We’ll listen together and find an arrangement that fits your voice.</p>
 <p class="rate"><strong>Full song production starts at $600.</strong> That includes five hours in the studio, plus editing, mixing and mastering. Additional studio time is $75 an hour.</p>
-<div class="actions"><a class="cta" href="#song">Tell me about your song</a><a href="#contact">Get in touch</a></div></div>
+<div class="actions"><a class="cta" href="#song">Tell me about your song</a></div></div>
 <img src="./room.jpg" alt="The recording desk, guitars and acoustic panels at Ocoee St Studio" fetchpriority="high"></section>
 <section class="split" id="andrew"><div class="bio"><img src="./andrew.webp" alt="Andrew Harris"><div><div class="tag">Your producer</div><h2>Andrew Harris</h2></div></div>
 <div><p>I’m Andrew, a producer, musician and music director. I record in my home studio in Chattanooga, TN, and handle the editing, mixing and mastering.</p>
-<p>I like to start with one question. What do you love about the way your song sounds when you play it on your own? That’s the part I want to keep as we build the arrangement.</p></div></section>
+<p>My goal as a producer is to serve the song and its purpose. I want to understand what you’re trying to say and what you love about the song when you sing or play it on your own. From the first arrangement decisions to the final master, I want to make sure that never gets lost.</p></div></section>
 <section id="sessions"><div class="tag">Inside a session</div><h2>Recording your song</h2>
 <div class="cols"><article><h3>Before we record</h3><p>Send a rough take or a song you love. We’ll talk through the key, tempo and instruments, and decide who’s playing each part.</p></article>
-<article><h3>In the studio</h3><p>We’ll try a few takes, listen back and make choices together. I’ll set up the microphones and headphone mix so you can focus on playing.</p></article>
-<article><h3>After the session</h3><p>I’ll edit, mix and master the recording. You’ll have two rounds of revisions to dial in the details before I send your WAV and MP3 files.</p></article></div>
+<article><h3>In the studio</h3><p>I’ll choose and position the microphones, then we’ll do a soundcheck and get your headphone mix right. Once you’re comfortable, we’ll record a few takes and listen back together.</p></article>
+<article><h3>After the session</h3><p>I’ll edit the takes and apply detailed manual pitch correction (if desired), then mix and master the recording. You’ll have two rounds of revisions to dial in the details before I send your WAV and MP3 files.</p></article></div>
 <div class="actions"><a href="#pricing">Explore pricing and options →</a></div></section>
-<section class="split" id="contact"><div><div class="tag">Contact & location</div><h2>Let’s talk music.</h2>
-<p>Tell me what you’re working on and when you’d like to record. Weekend sessions are available by appointment at no extra charge.</p></div>
-<address><strong>Ocoee St Studio</strong><br>Private home studio<br>Contact me for the address and directions.<br><div class="actions"><a class="cta" href="#song">Contact Andrew</a></div></address></section>
+<section class="split" id="contact"><div><h2>Start your project</h2>
+<p>Tell me a little about your song, explore your recording options and build an estimate.</p>
+<div class="actions"><a class="cta" href="#song">Plan your recording</a></div></div>
+<address><div class="tag">Location & availability</div><p><strong>Ocoee St Studio</strong><br>Private home studio in Chattanooga, TN</p><p>Recording sessions are available on weekends or by special appointment. There’s no extra charge for weekends.</p>Contact me for the address and directions.</address></section>
 </main><footer><span>Ocoee St Studio · Andrew Harris</span></footer></div><div hidden id="root"></div>
 <script>
-const url='https://andrewh-ops.github.io/production/?v=140#home';
+const url='https://andrewh-ops.github.io/production/?v=141#home';
 const menu=document.querySelector('#pageMenu'),dialog=document.querySelector('#shareDialog');
 function dismiss(e){if(!menu.contains(e.target))menu.open=false}
 document.addEventListener('pointerdown',dismiss);
@@ -128,7 +129,7 @@ function route(){
  if(plan&&!started){
   started=true;
   const app=document.createElement('script');
-  app.src='./main.js?v=3.1.0';
+  app.src='./main.js?v=3.1.1';
   app.onerror=()=>{root.innerHTML='<p>Unable to load the planner. <a href="./">Return to studio</a></p>'};
   document.body.appendChild(app);
  }
