@@ -11,9 +11,9 @@
 <meta property="og:image:alt" content="Inside Ocoee St Studio">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./wa47-48.png"><link rel="apple-touch-icon" href="./wa47-180.png">
-<link rel="manifest" href="./studio.webmanifest?v=293"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#faf7f0">
+<link rel="manifest" href="./studio.webmanifest?v=112"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#faf7f0">
 <link id="plannerStyle" rel="stylesheet" media="not all" href="./style.css?v=2.9.1">
-<style id="studioStyle">
+<style>#root[hidden],#studio[hidden]{display:none!important}</style><style id="studioStyle">
 @font-face{font-family:DM;src:url(./DMSans_400Regular.ttf);font-display:swap}
 @font-face{font-family:DM;src:url(./DMSans_700Bold.ttf);font-weight:bold;font-display:swap}
 @font-face{font-family:Lora;src:url(./Lora_400Regular.ttf);font-display:swap}
@@ -31,16 +31,16 @@ p{margin:0 0 16px;max-width:55ch}.actions{margin-top:26px;flex-wrap:wrap}.cta{ba
 .bio{display:flex;gap:22px;align-items:center}.bio img{border-radius:50%;object-fit:cover;object-position:42% 32%;width:clamp(90px,11vw,150px);aspect-ratio:1}.bio h2{font-size:clamp(31px,3.3vw,43px);margin-bottom:0}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:36px}.cols article{border-top:2px solid #99441f;padding-top:20px}
 address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback{padding:16px;background:#f0e5d6;overflow-wrap:anywhere}
-@media(max-width:800px){.hero,.split,.cols{grid-template-columns:1fr;gap:24px}.hero img{height:auto;aspect-ratio:16/9}.hero h1{font-size:clamp(50px,10vw,70px)}nav a{display:none}header,footer,.actions{gap:14px}.logo{font-size:16px}.actions{font-size:14px}.cta{padding:14px 17px}.cols p{margin:0}.bio{gap:16px}footer{flex-wrap:wrap}}
+@media(max-width:800px){.hero,.split,.cols{grid-template-columns:1fr;gap:24px}.hero img{height:auto;aspect-ratio:16/9}.hero h1{font-size:clamp(50px,10vw,70px)}header{flex-wrap:wrap}nav{display:contents}nav a{display:none}nav a:first-child{display:block;order:3;width:100%;border-top:1px solid #d8c9b8;padding-top:12px;color:#903916}nav a:first-child:after{content:' →'}header,footer,.actions{gap:14px}.logo{font-size:16px}.actions{font-size:14px}.cta{padding:14px 17px}.cols p{margin:0}.bio{gap:16px}footer{flex-wrap:wrap}}
 </style></head>
-<body><div id="studio"><header><a class="logo" href="./"><img alt="" width="40" height="40" src="./wa47-180.png">Ocoee St Studio</a>
-<nav><a href="#andrew">Meet Andrew</a><a href="#sessions">Sessions</a><a href="#contact">Contact</a>
+<body><div id="studio"><header><a class="logo" href="#home"><img alt="" width="40" height="40" src="./wa47-180.png">Ocoee St Studio</a>
+<nav><a href="#plan">Recording planner</a><a href="#andrew">Meet Andrew</a><a href="#sessions">Sessions</a><a href="#contact">Contact</a>
 <button id="share"><svg width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M5 10H2v10h16V10h-3"/></svg>Share</button></nav></header>
 <main><div id="fallback" hidden role="status"></div>
 <section class="hero"><div><div class="tag">Independent recording studio</div>
 <h1>Ocoee St<br><em>Studio</em></h1>
 <p>Bring a voice memo, a finished arrangement, or just a song you’ve been playing at home. We’ll listen together and decide how to record it.</p>
-<div class="actions"><a class="cta" href="./#song">Tell me about your song</a><a href="#contact">Get in touch</a></div></div>
+<div class="actions"><a class="cta" href="#song">Tell me about your song</a><a href="#contact">Get in touch</a></div></div>
 <img src="./room.jpg" alt="The recording desk, guitars and acoustic panels at Ocoee St Studio" fetchpriority="high"></section>
 <section class="split" id="andrew"><div class="bio"><img src="./andrew.webp" alt="Andrew Harris"><div><div class="tag">Your producer</div><h2>Andrew Harris</h2></div></div>
 <div><p>I’m Andrew, a producer, musician and music director. I record here in my home studio and handle the editing, mixing and mastering myself.</p>
@@ -49,13 +49,13 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 <div class="cols"><article><h3>Before we record</h3><p>Send a rough take or a song you love. We’ll talk through the key, tempo and instruments, and decide who’s playing each part.</p></article>
 <article><h3>In the studio</h3><p>We’ll try a few takes, listen back and make choices together. I’ll set up the microphones and headphone mix so you can focus on playing.</p></article>
 <article><h3>After the session</h3><p>I’ll edit, mix and master the recording. You’ll have two rounds of revisions to dial in the details before I send your WAV and MP3 files.</p></article></div>
-<div class="actions"><a href="./#pricing">Explore pricing and options →</a><a href="./#song">Open the recording planner</a></div></section>
+<div class="actions"><a href="#pricing">Explore pricing and options →</a><a href="#plan">Open the recording planner</a></div></section>
 <section class="split" id="contact"><div><div class="tag">Contact & location</div><h2>Let’s talk music.</h2>
 <p>Tell me what you’re working on and when you’d like to record. Weekend sessions are available by appointment.</p></div>
-<address><strong>Ocoee St Studio</strong><br>Private home studio<br>Contact me for the address and directions.<br><div class="actions"><a class="cta" href="./#song">Contact Andrew</a></div></address></section>
+<address><strong>Ocoee St Studio</strong><br>Private home studio<br>Contact me for the address and directions.<br><div class="actions"><a class="cta" href="#song">Contact Andrew</a></div></address></section>
 </main><footer><span>Ocoee St Studio · Andrew Harris</span><button id="copy">Copy studio link</button><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login">Producer login</a></footer></div><div hidden id="root"></div>
 <script>
-const url='https://andrewh-ops.github.io/production/';
+const url='https://andrewh-ops.github.io/production/?v=112';
 const info=document.querySelector('#fallback');
 async function copy(button){try{await navigator.clipboard.writeText(url);const old=button.innerHTML;button.disabled=true;button.textContent='Link copied';setTimeout(()=>{button.innerHTML=old;button.disabled=false},2000)}catch{info.hidden=false;info.textContent='Copy this link to share the studio — '+url;info.scrollIntoView()}}
 document.querySelector('#copy').onclick=e=>copy(e.currentTarget);
@@ -64,6 +64,10 @@ document.querySelector('#share').onclick=async function(){if(navigator.share){tr
 (()=>{
 const studio=document.getElementById('studio'),root=document.getElementById('root');
 let started=false;
+document.addEventListener('click',e=>{
+ const a=e.target.closest?.('#root a[href^="./#"]');
+ if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){e.preventDefault();location.hash=a.hash}
+});
 function route(){
  const plan=['#song','#pricing','#plan'].includes(location.hash);
  studio.hidden=plan;root.hidden=!plan;
