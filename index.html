@@ -11,7 +11,7 @@
 <meta property="og:image:alt" content="Inside Ocoee St Studio">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="./wa47-48.png"><link rel="apple-touch-icon" href="./wa47-180.png">
-<link rel="manifest" href="./studio.webmanifest?v=120"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#faf7f0">
+<link rel="manifest" href="./studio.webmanifest?v=121"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#faf7f0">
 <link id="plannerStyle" rel="stylesheet" media="not all" href="./style.css?v=2.9.1">
 <style>#root[hidden],#studio[hidden]{display:none!important}#root .siteBar nav{max-height:calc(100dvh - 88px);overflow-y:auto;overscroll-behavior:contain}#root .stepBack{display:inline-block;margin:0 0 14px;color:#893818;font-size:15px;text-decoration:underline;text-underline-offset:4px}@media print{#root .stepBack{display:none}}</style><style id="studioStyle">
 @font-face{font-family:DM;src:url(./DMSans_400Regular.ttf);font-display:swap}
@@ -78,7 +78,7 @@ address{font-style:normal;overflow-wrap:anywhere}footer{font-size:14px}#fallback
 <address><strong>Ocoee St Studio</strong><br>Private home studio<br>Contact me for the address and directions.<br><div class="actions"><a class="cta" href="#song">Contact Andrew</a></div></address></section>
 </main><footer><span>Ocoee St Studio · Andrew Harris</span><button id="copy">Copy studio link</button><a href="https://andrew-harris-production.andrewscookies.chatgpt.site/login">Producer login</a></footer></div><div hidden id="root"></div>
 <script>
-const url='https://andrewh-ops.github.io/production/?v=112';
+const url='https://andrewh-ops.github.io/production/?v=121#home';
 const menu=document.querySelector('#pageMenu'),dialog=document.querySelector('#shareDialog');
 function dismiss(e){if(!menu.contains(e.target))menu.open=false}
 document.addEventListener('pointerdown',dismiss);
@@ -101,6 +101,7 @@ document.querySelector('#share').onclick=async function(){if(navigator.share){tr
 (()=>{
 const studio=document.getElementById('studio'),root=document.getElementById('root');
 let started=false;
+if(!location.hash) history.replaceState(history.state,'',location.pathname+location.search+'#home');
 document.addEventListener('click',e=>{
  const a=e.target.closest?.('#root a[href^="./#"]');
  if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){e.preventDefault();location.hash=a.hash}
@@ -119,7 +120,7 @@ function route(){
  if(plan&&!started){
   started=true;
   const app=document.createElement('script');
-  app.src='./main.js?v=3.0.0';
+  app.src='./main.js?v=3.0.1';
   app.onerror=()=>{root.innerHTML='<p>Unable to load the planner. <a href="./">Return to studio</a></p>'};
   document.body.appendChild(app);
  }
